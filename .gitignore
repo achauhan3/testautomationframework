@@ -1,4 +1,34 @@
-/.idea/
-/src/test/resources/driver/
-/target/
-/src/test/resources/screenShots/
+# Maven build output
+target/
+
+# Compiled Java class files
+*.class
+
+# IDEs and editors
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# TestNG, reports, and logs
+test-output/
+screenshots/
+*.log
+
+# Browser driver binaries (Selenium Manager resolves drivers automatically)
+src/test/resources/driver/
+*.exe
+chromedriver
+geckodriver
+msedgedriver
+
+# Local environment files and secrets
+.env
+*.local.properties
+config-local.properties
